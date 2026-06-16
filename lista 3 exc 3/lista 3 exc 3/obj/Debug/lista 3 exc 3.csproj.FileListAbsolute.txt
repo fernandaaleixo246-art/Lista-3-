@@ -1,0 +1,7 @@
+C:\Users\Leticia\source\repos\lista 3 exc 3\lista 3 exc 3\bin\Debug\lista 3 exc 3.exe.config
+C:\Users\Leticia\source\repos\lista 3 exc 3\lista 3 exc 3\bin\Debug\lista 3 exc 3.exe
+C:\Users\Leticia\source\repos\lista 3 exc 3\lista 3 exc 3\bin\Debug\lista 3 exc 3.pdb
+C:\Users\Leticia\source\repos\lista 3 exc 3\lista 3 exc 3\obj\Debug\lista 3 exc 3.csproj.AssemblyReference.cache
+C:\Users\Leticia\source\repos\lista 3 exc 3\lista 3 exc 3\obj\Debug\lista 3 exc 3.csproj.CoreCompileInputs.cache
+C:\Users\Leticia\source\repos\lista 3 exc 3\lista 3 exc 3\obj\Debug\lista 3 exc 3.exe
+C:\Users\Leticia\source\repos\lista 3 exc 3\lista 3 exc 3\obj\Debug\lista 3 exc 3.pdb
